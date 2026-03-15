@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>8Ha's Console</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { box-sizing: border-box; transition: all 0.3s ease; }
+        
+        :root {
+            --accent-yellow: #f1c40f;
+            --accent-glow: rgba(241, 196, 15, 0.3);
+            --bg-dark: #0f0f0f;
+            --card-glass: rgba(255, 255, 255, 0.03);
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: radial-gradient(circle at top right, #1a1a1a, var(--bg-dark));
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 80px 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .header h1 {
+            font-size: 2.8rem;
+            letter-spacing: 1px;
+            background: linear-gradient(90deg, var(--accent-yellow), #f39c12);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 0;
+            font-weight: 800;
+        }
+
+        .header p {
+            color: #666;
+            margin-top: 10px;
+            letter-spacing: 4px;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            font-weight: 500;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+            width: 100%;
+            max-width: 1000px;
+        }
+
+        /* 工具卡片 */
+        .card {
+            background: var(--card-glass);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            padding: 40px 30px;
+            text-align: left;
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(12px);
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.07);
+            border-color: var(--accent-yellow);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.6), 0 0 20px var(--accent-glow);
+        }
+
+        .card i {
+            font-size: 2.4rem;
+            margin-bottom: 25px;
+            color: var(--accent-yellow); /* 圖標色 */
+        }
+
+        .card h3 {
+            margin: 0 0 12px 0;
+            font-size: 1.35rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .card p {
+            margin: 0;
+            font-size: 0.95rem;
+            color: #94a3b8;
+            line-height: 1.6;
+        }
+
+        /* 右上角狀態點 */
+        .status-dot {
+            position: absolute;
+            top: 25px;
+            right: 25px;
+            height: 6px;
+            width: 6px;
+            background: var(--accent-yellow);
+            border-radius: 50%;
+            box-shadow: 0 0 10px var(--accent-yellow);
+        }
+
+        @media (max-width: 600px) {
+            .grid { grid-template-columns: 1fr; }
+            .header h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>HAHAHAHAHAHAHAHA's Tool</h1>
+        <p>僅提供學習交流使用，鼻要抓窩去土城看守所QQ</p>
+    </div>
+
+    <div class="grid">
+        
+        <a href="https://hahatool.github.io/simple-url-opener/" class="card">
+            <div class="status-dot"></div>
+            <i class="fas fa-external-link-alt"></i>
+            <h3>自動網頁開啟工具</h3>
+            <p>自動依序開啟網頁並可設定間隔時間</p>
+        </a>
+
+        <a href="https://hahatool.github.io/my-private-tools9845312/" class="card">
+            <div class="status-dot"></div>
+            <i class="fas fa-ticket-alt"></i>
+            <h3>票券批量修改工具</h3>
+            <p>依據原圖批量修改票券，並支援自動判斷或手動定位(當前僅支援CODE-128)</p>
+        </a>
+
+        <a href="https://hahatool.github.io/my-private-tools4543154/" class="card">
+            <div class="status-dot"></div>
+            <i class="fas fa-barcode"></i>
+            <h3>票券條碼產生器</h3>
+            <p>依據序號與自定義內容批量產生票券(支援CODE-128/39)</p>
+        </a>
+
+    </div>
+
+</body>
+</html>
